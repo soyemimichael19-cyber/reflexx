@@ -2,7 +2,7 @@
 
 A fast-paced, high-energy neon reflex arcade game built for pure fun and quick break-time runs.
 
-**Produced by Soyemi Michael • P.K.A Aepx**
+**Produced by Soyemi Michael • P.K.A Apex**
 
 🎮 **Play Live:** [https://soyemimichael19-cyber.github.io/reflexx/](https://soyemimichael19-cyber.github.io/reflexx/)
 

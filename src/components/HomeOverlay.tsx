@@ -137,7 +137,7 @@ export function HomeOverlay({
         <div className="text-[10px] sm:text-[11px] font-bold uppercase tracking-[0.2em] text-white/45 text-center">
           Produced by <span className="text-white/85">Soyemi Michael</span>{' '}
           <span className="text-white/30">•</span>{' '}
-          <span style={{ color: theme.player }}>P.K.A Aepx</span>
+          <span style={{ color: theme.player }}>P.K.A Apex</span>
         </div>
       </div>
     </div>

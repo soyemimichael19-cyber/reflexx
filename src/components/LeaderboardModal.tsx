@@ -141,7 +141,7 @@ export function LeaderboardModal({ save, onClose }: LeaderboardModalProps) {
         <div className="mt-3 pt-3 border-t border-white/8 flex items-center justify-between text-[10px] text-white/45 font-semibold gap-2">
           <span className="uppercase tracking-wider truncate">
             Produced by <span className="text-white/75">Soyemi Michael</span> •{' '}
-            <span style={{ color: theme.player }}>P.K.A Aepx</span>
+            <span style={{ color: theme.player }}>P.K.A Apex</span>
           </span>
           <span className="font-mono-num text-white/80 shrink-0">
             {save.totalRuns} RUNS
